@@ -456,7 +456,7 @@ export default function AIconic({ initialPrompt }: AIconicProps) {
             <button onClick={() => setShowSidebar(!showSidebar)} style={{ padding: '6px', background: 'none', border: 'none', cursor: 'pointer', borderRadius: '6px', color: '#6b7280' }}>
               <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
             </button>
-            <img src="/icon_rename.svg" alt="Logo" style={{ width: '32px', height: '32px', borderRadius: '8px' }} />
+            <img src="/icon.svg" alt="Logo" style={{ width: '32px', height: '32px', borderRadius: '8px' }} />
 
 
             {/* <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 600, fontSize: '14px' }}>A</div> */}
