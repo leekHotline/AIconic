@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="18" fill="#F1F3F8"/>
-  <path d="M12.5 50 26.4 15.8c1.9-4.8 9.3-4.8 11.2 0L51.5 50H42l-3.5-8.8h-13L22 50z M25.3 37.2h13.4L32 19.8z" fill="#20212A" fill-rule="evenodd" clip-rule="evenodd"/>
-  <circle cx="32" cy="29.7" r="2.4" fill="#5666D8"/>
+  <rect width="64" height="64" fill="#29244F"/>
+  <rect x="9" y="9" width="21" height="21" rx="6" fill="#F5F1E9"/>
+  <path d="m19.5 12.8 6.7 6.7-6.7 6.7-6.7-6.7z" fill="none" stroke="#6259C7" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="34" y="9" width="21" height="21" rx="6" fill="#7773DE"/>
+  <path d="m44.5 12.7 6.8 6.8-6.8 6.8-6.8-6.8z" fill="#FFFDF8"/>
+  <rect x="9" y="34" width="21" height="21" rx="6" fill="#E8876C"/>
+  <path d="m19.5 37.8 6.7 6.7-6.7 6.7-6.7-6.7z" fill="#39294F"/>
+  <path d="m19.5 37.8 6.7 6.7H12.8z" fill="#F5F1E9"/>
+  <rect x="34" y="34" width="21" height="21" rx="6" fill="#8BD0C0"/>
+  <path d="m44.5 37.8 6.7 6.7-6.7 6.7-6.7-6.7z" fill="#29314D"/>
+  <path d="m44.5 40.5 4 4-4 4-4-4z" fill="#D9F0EA"/>
 </svg>
