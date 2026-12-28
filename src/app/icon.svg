@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none">
-  <defs>
-    <linearGradient id="brand" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4338CA"/>
-      <stop offset="1" stop-color="#7C3AED"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="url(#brand)"/>
-  <path d="M6.5 18.5 10.6 6.7a1.5 1.5 0 0 1 2.8 0l4.1 11.8M8.8 13.5h6.4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m18.5 4.5.65 1.85L21 7l-1.85.65L18.5 9.5l-.65-1.85L16 7l1.85-.65z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#F1F3F8"/>
+  <path d="M12.5 50 26.4 15.8c1.9-4.8 9.3-4.8 11.2 0L51.5 50H42l-3.5-8.8h-13L22 50z M25.3 37.2h13.4L32 19.8z" fill="#20212A" fill-rule="evenodd" clip-rule="evenodd"/>
+  <circle cx="32" cy="29.7" r="2.4" fill="#5666D8"/>
 </svg>
